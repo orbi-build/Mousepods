@@ -730,6 +730,7 @@
  "lang.auto": "Automatique",
  "lang.de": "Deutsch",
  "lang.en": "English",
+ "lang.es": "Español",
  "lang.fr": "Français",
  "log.aap_packets_exchanged_1_motion_packet_in": "Paquets AAP échangés (1 paquet de mouvement sur 100 affiché).",
  "log.counters_per_opcode": "Compteurs par opcode",
